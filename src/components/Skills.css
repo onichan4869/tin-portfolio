@@ -1,0 +1,32 @@
+#skills {
+  background: #f4f4f4;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+#skills h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+#skills ul {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+#skills li {
+  background: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  font-weight: bold;
+  transition: transform 0.3s, background 0.3s;
+}
+
+#skills li:hover {
+  transform: scale(1.1);
+  background: #ff416c;
+  color: white;
+}
